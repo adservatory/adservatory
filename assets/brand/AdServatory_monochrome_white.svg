@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="35 -30 954 1070" width="954" height="1070" role="img"><title>AdServatory monochrome emblem</title><defs>
+ <path id="outerTop" d="M151 573 C130 487 130 393 147 288 L338 228 M686 228 L877 288 C894 393 894 487 873 573"/>
+ <path id="outerBottom" d="M164 614 C224 791 342 908 512 988 C682 908 800 791 860 614"/>
+ <path id="mainTop" d="M202 570 C183 495 182 401 194 323 C304 282 408 240 512 245 C616 240 720 282 830 323 C842 401 841 495 822 570"/>
+ <path id="mainBottom" d="M214 616 C270 763 373 873 512 926 C651 873 754 763 810 616"/>
+
+ </defs>
+<g id="observatory" stroke-linejoin="round"><path d="M337 254 C334 192 354 148 401 111 C430 88 471 105 502 142 C526 173 540 204 542 233 C462 232 394 242 337 262 Z" fill="#FFFFFF"/><path d="M405 107 C451 72 507 69 552 80 C624 96 674 151 687 224 L688 256" fill="none" stroke="#FFFFFF" stroke-width="24"/><circle cx="568" cy="150" r="25" fill="#FFFFFF"/><path d="M568 143 L735 -2 L773 40 L575 160 Z" fill="#FFFFFF" opacity="1"/></g><g fill="none" stroke-linejoin="round" id="shield-structure"><use stroke="#FFFFFF" stroke-width="46" xlink:href="#mainTop"/><use stroke="#FFFFFF" stroke-width="46" xlink:href="#mainBottom"/><use stroke="#FFFFFF" stroke-width="16" xlink:href="#outerTop"/><use stroke="#FFFFFF" stroke-width="16" xlink:href="#outerBottom"/><path d="M237 422 L242 357 L356 323 M240 486 Q243 527 253 563 M773 562 Q790 465 783 358 L690 329 L670 348 L599 335 M269 620 Q290 681 326 721 M512 862 C609 813 691 737 736 668" stroke="#FFFFFF" stroke-width="13"/><path d="M334 730 C382 784 440 829 499 856 L512 676 L525 856 C546 845 565 834 583 821 L587 827 Q550 849 512 873 C437 843 370 791 327 737 Z" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+ </g><g id="code-braces" fill="#FFFFFF">
+ <path id="left-brace" d="M320 381 L320 394 L312 394 Q301 394 301 407 L301 429 Q301 443 288 450 Q301 457 301 472 L301 495 Q301 507 312 507 L320 507 L320 520 L308 520 Q281 520 281 494 L281 469 Q281 457 270 457 L270 444 Q281 444 281 431 L281 407 Q281 381 307 381 Z"/>
+ <use xlink:href="#left-brace" transform="translate(1024 0) scale(-1 1)"/>
+</g>
+<path id="ecg-outline" d="M73 594 L352 569 L398 445 L432.5 538 L512 216 L600 573 L640 452 L681 572 L687 567 L951 594 L705 613 L669 666 L642 595 L592 768 L548 603 L476 603 L446 711 L398 576 L383 614 Z M512 455 L487 556 L536 556 Z" fill="#FFFFFF" fill-rule="evenodd"/>
+ </svg>

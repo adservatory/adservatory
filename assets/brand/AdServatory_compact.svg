@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="35 -135 954 1160" width="954" height="1160" role="img"><title>AdServatory compact emblem</title><defs>
+ <linearGradient id="edge" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#13245d"/><stop offset=".5" stop-color="#174c79"/><stop offset="1" stop-color="#1e1557"/></linearGradient>
+ <linearGradient id="shield" x1="0" y1="0" x2=".72" y2="1"><stop stop-color="#208dcc"/><stop offset=".19" stop-color="#48dbe8"/><stop offset=".45" stop-color="#1986bc"/><stop offset=".73" stop-color="#2159a0"/><stop offset="1" stop-color="#40338f"/></linearGradient>
+ <linearGradient id="circuit" x1="0" y1="0" x2=".35" y2="1"><stop stop-color="#59c9db"/><stop offset=".5" stop-color="#3399c3"/><stop offset="1" stop-color="#23569c"/></linearGradient>
+ <linearGradient id="domePanel" x1=".35" y1="0" x2=".6" y2="1"><stop stop-color="#277bb9"/><stop offset=".45" stop-color="#315fa7"/><stop offset="1" stop-color="#4d3d94"/></linearGradient>
+ <linearGradient id="domeBand" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#63d8e7"/><stop offset=".32" stop-color="#267aab"/><stop offset=".75" stop-color="#343d91"/><stop offset="1" stop-color="#6850a1"/></linearGradient>
+ <linearGradient id="brace" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#2dc4d7"/><stop offset=".48" stop-color="#158fbe"/><stop offset="1" stop-color="#135788"/></linearGradient>
+ <linearGradient id="pulseEdge" x1=".15" y1="0" x2=".6" y2="1"><stop stop-color="#292050"/><stop offset=".5" stop-color="#1b1950"/><stop offset="1" stop-color="#38165d"/></linearGradient>
+ <radialGradient id="lens" cx=".30" cy=".28" r=".85" fx=".23" fy=".20"><stop stop-color="#dcffff"/><stop offset=".24" stop-color="#9cf1f5"/><stop offset=".52" stop-color="#4fc8e2"/><stop offset=".78" stop-color="#237eae"/><stop offset="1" stop-color="#24417f"/></radialGradient>
+ <linearGradient id="lensRim" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#88e3ed"/><stop offset=".33" stop-color="#4699c7"/><stop offset=".68" stop-color="#354b90"/><stop offset="1" stop-color="#57409a"/></linearGradient>
+ <linearGradient id="beam" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="350" y2="0"><stop stop-color="#75edf5" stop-opacity=".74"/><stop offset=".18" stop-color="#48dce9" stop-opacity=".64"/><stop offset=".57" stop-color="#37c9e7" stop-opacity=".43"/><stop offset=".83" stop-color="#39cbe5" stop-opacity=".19"/><stop offset="1" stop-color="#39cbe5" stop-opacity="0"/></linearGradient>
+ <path id="outerTop" d="M151 573 C130 487 130 393 147 288 L338 228 M686 228 L877 288 C894 393 894 487 873 573"/>
+ <path id="outerBottom" d="M164 614 C224 791 342 908 512 988 C682 908 800 791 860 614"/>
+ <path id="mainTop" d="M202 570 C183 495 182 401 194 323 C304 282 408 240 512 245 C616 240 720 282 830 323 C842 401 841 495 822 570"/>
+ <path id="mainBottom" d="M214 616 C270 763 373 873 512 926 C651 873 754 763 810 616"/>
+
+ <linearGradient id="ecg-body" gradientUnits="userSpaceOnUse" x1="510" y1="245" x2="510" y2="735">
+ <stop stop-color="#f35ce6"/><stop offset=".20" stop-color="#e92ad4"/><stop offset=".38" stop-color="#a746ce"/><stop offset=".58" stop-color="#6451b8"/><stop offset=".70" stop-color="#48439e"/><stop offset=".85" stop-color="#8526aa"/><stop offset="1" stop-color="#c740c9"/></linearGradient>
+ <linearGradient id="ecg-rim" gradientUnits="userSpaceOnUse" x1="510" y1="245" x2="510" y2="735">
+ <stop stop-color="#f7b7f3"/><stop offset=".29" stop-color="#f382e9"/><stop offset=".55" stop-color="#a26bd7"/><stop offset=".72" stop-color="#6954bf"/><stop offset="1" stop-color="#e36de6"/></linearGradient>
+ <linearGradient id="ecg-left-face" gradientUnits="userSpaceOnUse" x1="508" y1="270" x2="444" y2="680">
+ <stop stop-color="#f781e6"/><stop offset=".25" stop-color="#ee4bdc"/><stop offset=".52" stop-color="#9b55ca"/><stop offset=".76" stop-color="#5b54b1"/><stop offset="1" stop-color="#5f1f9d"/></linearGradient>
+ <linearGradient id="ecg-right-face" gradientUnits="userSpaceOnUse" x1="530" y1="280" x2="592" y2="725">
+ <stop stop-color="#f32ad6"/><stop offset=".26" stop-color="#c237cb"/><stop offset=".50" stop-color="#8251bf"/><stop offset=".68" stop-color="#7167ba"/><stop offset=".86" stop-color="#9c2cb7"/><stop offset="1" stop-color="#d343d4"/></linearGradient>
+ <clipPath id="ecg-color-clip"><path clip-rule="evenodd" d="M154 594 L359 580 L398 470 L434 566 L512 248 L599 603 L640 477 L679 592 L691 576 L871 594 L699 605 L670 646 L642 570 L592 734 L555 594 L468 594 L445 684 L398 551 L376 605 Z M512 420 L476 564 L548 564 Z"/></clipPath>
+</defs>
+<g id="observatory" stroke-linejoin="round">
+ <!-- Rear shell arch, open spaces are true transparent cutouts -->
+ <path d="M404 102 C451 72 507 69 552 80 C624 96 674 151 687 224 L688 256 L655 248 C650 181 614 123 566 101 C517 79 463 91 425 117 Z" fill="url(#domeBand)" stroke="#202a65" stroke-width="8"/>
+ <path d="M547 87 C605 95 655 152 666 227 L667 253 L637 245 C636 182 608 132 570 110 Z" fill="url(#domeBand)" stroke="#27336f" stroke-width="6"/>
+ <!-- Telescope lens mount -->
+ <g id="optics" transform="rotate(-43 565 150)">
+  <ellipse cx="563" cy="151" rx="28" ry="36" fill="#29346d" stroke="#24306a" stroke-width="4"/>
+  <ellipse cx="566" cy="150" rx="23" ry="30" fill="url(#lensRim)" stroke="#314579" stroke-width="2"/>
+  <ellipse cx="568" cy="150" rx="17.5" ry="24" fill="url(#lens)" stroke="#225a89" stroke-width="1.8"/>
+  <path d="M554 144 Q554 131 563 128 Q569 125 575 130" fill="none" stroke="#c7fcff" stroke-opacity=".65" stroke-width="2.4" stroke-linecap="round"/>
+ </g>
+ <!-- Filled left panel and wide arched structural band -->
+ <path d="M337 254 C334 192 354 148 401 111 C430 88 471 105 502 142 C526 173 540 204 542 233 C462 232 394 242 337 262 Z" fill="url(#domePanel)" stroke="#26306c" stroke-width="8"/>
+ <path d="M405 107 C426 83 465 84 493 101 C536 127 551 183 555 232 L508 236 C505 174 481 124 442 111 C428 107 416 108 405 107 Z" fill="url(#domeBand)" stroke="#243168" stroke-width="7"/>
+ </g>
+<g id="shield-structure" fill="none" stroke-linejoin="round" stroke-linecap="butt"><use stroke="url(#edge)" stroke-width="22" xlink:href="#outerTop"/><use stroke="url(#shield)" stroke-width="12" xlink:href="#outerTop"/><use stroke="url(#edge)" stroke-width="22" xlink:href="#outerBottom"/><use stroke="url(#shield)" stroke-width="12" xlink:href="#outerBottom"/><use stroke="url(#edge)" stroke-width="48" xlink:href="#mainTop"/><use stroke="url(#shield)" stroke-width="34" xlink:href="#mainTop"/><use stroke="url(#edge)" stroke-width="48" xlink:href="#mainBottom"/><use stroke="url(#shield)" stroke-width="34" xlink:href="#mainBottom"/><path d="M239 423 L243 357 L389 312 M249 510 L253 563 M773 562 Q790 465 783 358 L690 329 L670 348 L599 335 M269 620 Q298 689 334 730 M334 730 C382 784 440 829 499 856 L512 676 L525 856 C609 813 691 737 736 668" stroke="url(#circuit)" stroke-width="12"/><path d="M334 730 C382 784 440 829 499 856 L512 676 L525 856 C546 845 565 834 583 821 L587 827 Q550 849 512 873 C437 843 370 791 327 737 Z" fill="url(#circuit)" stroke="#275f91" stroke-width="3"/>
+ </g><g id="code-braces" fill="url(#brace)">
+ <path id="left-brace" d="M320 381 L320 394 L312 394 Q301 394 301 407 L301 429 Q301 443 288 450 Q301 457 301 472 L301 495 Q301 507 312 507 L320 507 L320 520 L308 520 Q281 520 281 494 L281 469 Q281 457 270 457 L270 444 Q281 444 281 431 L281 407 Q281 381 307 381 Z"/>
+ <use xlink:href="#left-brace" transform="translate(1024 0) scale(-1 1)"/>
+</g>
+<g id="ecg-A" fill-rule="evenodd"><path id="ecg-outline" d="M73 594 L352 569 L398 445 L432.5 538 L512 216 L600 573 L640 452 L681 572 L687 567 L951 594 L705 613 L669 666 L642 595 L592 768 L548 603 L476 603 L446 711 L398 576 L383 614 Z M512 455 L487 556 L536 556 Z" fill="url(#pulseEdge)"/>
+ <path id="ecg-base" d="M154 594 L359 580 L398 470 L434 566 L512 248 L599 603 L640 477 L679 592 L691 576 L871 594 L699 605 L670 646 L642 570 L592 734 L555 594 L468 594 L445 684 L398 551 L376 605 Z M512 420 L476 564 L548 564 Z" fill="url(#ecg-body)"/>
+ <g clip-path="url(#ecg-color-clip)"><path d="M398 523 L434 566 L512 248 L512 398 L445 648 L445 684 Z" fill="url(#ecg-left-face)"/>
+  <path d="M512 248 L599 603 L592 660 L512 398 Z" fill="url(#ecg-right-face)"/>
+  <path d="M154 594 L359 580 L398 470 L434 566 L512 248 L599 603 L640 477 L679 592 L691 576 L871 594 L699 605 L670 646 L642 570 L592 734 L555 594 L468 594 L445 684 L398 551 L376 605 Z M512 420 L476 564 L548 564 Z" fill="none" stroke="url(#ecg-rim)" stroke-width="9" stroke-linejoin="miter" stroke-miterlimit="12"/>
+ </g></g><g id="observation-beam" transform="translate(565 150) rotate(-43)"><path d="M0 -9 Q90 -23 350 -60 L350 60 Q90 23 0 9 Z" fill="url(#beam)"/></g></svg>

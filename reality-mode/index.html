@@ -2,11 +2,12 @@
 <html lang="en">
 
 <head>
+<link rel="icon" type="image/svg+xml" href="https://adpulse-guard.github.io/adpulse-guard/assets/brand/AdServatory_favicon.svg">
     <meta name="referrer" content="no-referrer">
 <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>AdPulse Guard · Reality Mode™</title>
+  <title>AdServatory · Reality Mode™</title>
 
   <style>
     :root {
@@ -439,8 +440,8 @@ body {
   <div class="loading-screen">
 
     <img
-      src="https://adpulse-guard.github.io/adpulse-guard/Logo%20Shield.png"
-      alt="AdPulse Guard"
+      src="https://adpulse-guard.github.io/adpulse-guard/assets/brand/AdServatory_compact.svg"
+      alt="AdServatory"
       class="loading-logo"
     />
 
@@ -690,14 +691,14 @@ body {
               <div class="brand-row">
 
                 <img
-                  src="${escapeHtml(data.logoUrl)}"
-                  alt="AdPulse Guard"
+                  src="${escapeHtml(!data.logoUrl || /Logo(?:%20| )Shield\.png(?:[?#].*)?$/i.test(data.logoUrl) ? 'https://adpulse-guard.github.io/adpulse-guard/assets/brand/AdServatory_compact.svg' : data.logoUrl)}"
+                  alt="AdServatory"
                 />
 
                 <span>
 
                   <strong>
-                    AdPulse Guard
+                    AdServatory
                   </strong>
 
                   <span style="opacity:0.6;">

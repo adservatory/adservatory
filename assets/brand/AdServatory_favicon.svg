@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="35 -30 954 1070" width="64" height="64" role="img"><title>AdServatory micro emblem</title><defs>
+ <linearGradient id="shield" x1="0" y1="0" x2=".72" y2="1"><stop stop-color="#208dcc"/><stop offset=".19" stop-color="#48dbe8"/><stop offset=".45" stop-color="#1986bc"/><stop offset=".73" stop-color="#2159a0"/><stop offset="1" stop-color="#40338f"/></linearGradient>
+ <linearGradient id="domePanel" x1=".35" y1="0" x2=".6" y2="1"><stop stop-color="#277bb9"/><stop offset=".45" stop-color="#315fa7"/><stop offset="1" stop-color="#4d3d94"/></linearGradient>
+ <linearGradient id="domeBand" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#63d8e7"/><stop offset=".32" stop-color="#267aab"/><stop offset=".75" stop-color="#343d91"/><stop offset="1" stop-color="#6850a1"/></linearGradient>
+ <path id="mainTop" d="M202 570 C183 495 182 401 194 323 C304 282 408 240 512 245 C616 240 720 282 830 323 C842 401 841 495 822 570"/>
+ <path id="mainBottom" d="M214 616 C270 763 373 873 512 926 C651 873 754 763 810 616"/>
+
+ <linearGradient id="ecg-body" gradientUnits="userSpaceOnUse" x1="510" y1="245" x2="510" y2="735">
+ <stop stop-color="#f35ce6"/><stop offset=".20" stop-color="#e92ad4"/><stop offset=".38" stop-color="#a746ce"/><stop offset=".58" stop-color="#6451b8"/><stop offset=".70" stop-color="#48439e"/><stop offset=".85" stop-color="#8526aa"/><stop offset="1" stop-color="#c740c9"/></linearGradient>
+ </defs>
+<g id="observatory" stroke-linejoin="round"><path d="M337 254 C334 192 354 148 401 111 C430 88 471 105 502 142 C526 173 540 204 542 233 C462 232 394 242 337 262 Z" fill="url(#domePanel)" stroke="#26336f" stroke-width="12"/><path d="M405 107 C451 72 507 69 552 80 C624 96 674 151 687 224 L688 256" fill="none" stroke="url(#domeBand)" stroke-width="32"/><circle cx="568" cy="150" r="28" fill="#1c427c"/><circle cx="568" cy="150" r="19" fill="#91e9f3"/><path d="M568 143 L735 -2 L773 40 L575 160 Z" fill="#4bcfe4" opacity=".78"/></g><g fill="none" stroke-linejoin="round" id="shield-structure"><use stroke="url(#shield)" stroke-width="55" xlink:href="#mainTop"/><use stroke="url(#shield)" stroke-width="55" xlink:href="#mainBottom"/></g><g fill-rule="evenodd" id="ecg-A"><path id="ecg-outline" d="M73 594 L352 569 L398 445 L432.5 538 L512 216 L600 573 L640 452 L681 572 L687 567 L951 594 L705 613 L669 666 L642 595 L592 768 L548 603 L476 603 L446 711 L398 576 L383 614 Z M512 455 L487 556 L536 556 Z" fill="#22204f"/>
+ <path id="ecg-base" d="M154 594 L359 580 L398 470 L434 566 L512 248 L599 603 L640 477 L679 592 L691 576 L871 594 L699 605 L670 646 L642 570 L592 734 L555 594 L468 594 L445 684 L398 551 L376 605 Z M512 420 L476 564 L548 564 Z" fill="url(#ecg-body)"/>
+ </g></svg>
