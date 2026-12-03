@@ -61,19 +61,22 @@ body {
     }
 
     .brand-row img {
-      width: 30px;
-      height: 30px;
-      opacity: 0.85;
-
-      filter:
-        drop-shadow(
-          0 0 10px
-          rgba(48,146,255,0.35)
-        )
-        drop-shadow(
-          0 0 24px
-          rgba(155,87,250,0.22)
-        );
+      display: block;
+      width: 192px;
+      max-width: 100%;
+      height: auto;
+      flex: 0 1 auto;
+      opacity: 1;
+    }
+    .reality-brand-label {
+      color: var(--apg-muted);
+      font-size: 14px;
+      white-space: nowrap;
+    }
+    @media (max-width: 440px) {
+      .brand-row { flex-wrap: wrap; gap: 4px 10px; }
+      .brand-row img { width: 168px; }
+      .reality-brand-label { font-size: 12px; }
     }
 
     .box {
@@ -348,12 +351,13 @@ body {
 }
 
 .loading-logo {
-  width: 42px;
-  height: 42px;
+  width: 88px;
+  height: 104px;
+  object-fit: contain;
 
   margin-bottom: 14px;
 
-  opacity: 0.9;
+  opacity: 1;
 
   filter:
     drop-shadow(
@@ -440,7 +444,7 @@ body {
   <div class="loading-screen">
 
     <img
-      src="https://adpulse-guard.github.io/adpulse-guard/assets/brand/AdServatory_compact.svg"
+      src="https://adpulse-guard.github.io/adpulse-guard/assets/brand/AdServatory_primary.svg"
       alt="AdServatory"
       class="loading-logo"
     />
@@ -689,24 +693,9 @@ body {
             .innerHTML = `
 
               <div class="brand-row">
-
-                <img
-                  src="${escapeHtml(!data.logoUrl || /Logo(?:%20| )Shield\.png(?:[?#].*)?$/i.test(data.logoUrl) ? 'https://adpulse-guard.github.io/adpulse-guard/assets/brand/AdServatory_compact.svg' : data.logoUrl)}"
-                  alt="AdServatory"
-                />
-
-                <span>
-
-                  <strong>
-                    AdServatory
-                  </strong>
-
-                  <span style="opacity:0.6;">
-                    · Reality Mode™
-                  </span>
-
-                </span>
-
+                <img src="https://adpulse-guard.github.io/adpulse-guard/assets/brand/AdServatory_horizontal_dark.svg"
+                  alt="AdServatory" width="1055" height="310" />
+                <span class="reality-brand-label">· Reality Mode™</span>
               </div>
 
 

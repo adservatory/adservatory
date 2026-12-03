@@ -110,6 +110,19 @@
 
 /* Maintain readable filter caption in the Explorer. */
 .dark .text-xs.uppercase.text-gray-500{color:#a4b4d0 !important;}
+
+/* AdServatory lockup follows the dashboard's existing theme class. */
+.adservatory-brand{flex:none;width:204px;max-width:100%;line-height:0}
+.adservatory-brand img{width:100%;height:auto;display:block;object-fit:contain}
+.adservatory-brand .brand-dark{display:none}
+html.dark .adservatory-brand .brand-light{display:none}
+html.dark .adservatory-brand .brand-dark{display:block}
+.adservatory-header{flex-wrap:wrap;column-gap:16px;row-gap:10px}
+.adservatory-header-left{flex-wrap:wrap;column-gap:24px;row-gap:8px;min-width:0}
+@media(max-width:767px){
+  .adservatory-brand{width:180px}
+  .adservatory-header-left{width:100%;column-gap:14px}
+}
 </style>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -121,16 +134,14 @@
 <body class="bg-gray-50 dark:bg-darkbg text-gray-900 dark:text-white font-sans min-h-screen">
 
 <header class="bg-white dark:bg-darkcard shadow-sm">
-  <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+  <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between adservatory-header">
     
-    <div class="flex items-center gap-8">
+    <div class="flex items-center gap-8 adservatory-header-left">
 
-      <div class="flex items-center gap-2">
-        <img src="../assets/brand/AdServatory_compact.svg" class="h-8 w-7 object-contain" alt="" />
-        <span class="text-sm font-semibold tracking-wide">
-          AdServatory
-        </span>
-      </div>
+      <div class="adservatory-brand">
+    <img class="brand-light" src="../assets/brand/AdServatory_horizontal_light.svg" alt="AdServatory" width="1055" height="310" />
+    <img class="brand-dark" src="../assets/brand/AdServatory_horizontal_dark.svg" alt="AdServatory" width="1055" height="310" />
+  </div>
 
       <nav class="flex items-center gap-4 text-sm">
 

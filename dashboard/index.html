@@ -75,6 +75,19 @@
 .dark #dashboardContent .uppercase.text-gray-500{color:#a4b4d0 !important;}
 .dark #copyOffenderPagesBtn,
 .dark #copySlotsBtn{color:#a9a1ff !important;}
+
+/* AdServatory lockup follows the dashboard's existing theme class. */
+.adservatory-brand{flex:none;width:204px;max-width:100%;line-height:0}
+.adservatory-brand img{width:100%;height:auto;display:block;object-fit:contain}
+.adservatory-brand .brand-dark{display:none}
+html.dark .adservatory-brand .brand-light{display:none}
+html.dark .adservatory-brand .brand-dark{display:block}
+.adservatory-header{flex-wrap:wrap;column-gap:16px;row-gap:10px}
+.adservatory-header-left{flex-wrap:wrap;column-gap:24px;row-gap:8px;min-width:0}
+@media(max-width:767px){
+  .adservatory-brand{width:180px}
+  .adservatory-header-left{width:100%;column-gap:14px}
+}
 </style>
 </head>
 
@@ -91,16 +104,14 @@
 </div>
 
 <header class="bg-white dark:bg-darkcard shadow-sm">
-  <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+  <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between adservatory-header">
     
-    <div class="flex items-center gap-8">
+    <div class="flex items-center gap-8 adservatory-header-left">
 
   <!-- BRAND -->
-  <div class="flex items-center gap-2">
-    <img src="../assets/brand/AdServatory_compact.svg" class="h-8 w-7 object-contain" alt="" />
-    <span class="text-sm font-semibold tracking-wide">
-      AdServatory
-    </span>
+  <div class="adservatory-brand">
+    <img class="brand-light" src="../assets/brand/AdServatory_horizontal_light.svg" alt="AdServatory" width="1055" height="310" />
+    <img class="brand-dark" src="../assets/brand/AdServatory_horizontal_dark.svg" alt="AdServatory" width="1055" height="310" />
   </div>
 
   <!-- NAV -->
