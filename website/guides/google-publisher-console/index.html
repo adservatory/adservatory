@@ -2,11 +2,13 @@
 <html lang="en">
 <head>
 <link rel="icon" type="image/svg+xml" href="../../../assets/brand/AdServatory_favicon.svg">
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NPWRPJXN"></script>
+<!-- Google tag (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YBM0RL0Z5Q"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  gtag('config', 'G-YBM0RL0Z5Q');
 </script>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="only dark">
@@ -29,4 +31,77 @@
 <section><h2>What manual GPT debugging cannot establish by itself</h2><p>A manual inspection describes the page and session you are investigating. A healthy inspection does not demonstrate that all other users, layouts or page loads were healthy. Intermittent failures can depend on consent state, responsive templates, timing, network conditions or releases.</p><p>Likewise, a browser diagnostic cannot independently establish account-level revenue, contractual delivery obligations or the precise reason for every unfilled response. Use GAM reporting and delivery tools for those investigations.</p></section>
 <section class="panel"><h2>Google Publisher Console and continuous ad monitoring</h2><p>These tools are complementary. AdServatory collects browser-side delivery observations and alerts on selected signals while the publisher's site is being used. Ad Ops can use affected-page and slot context to decide where to investigate with Publisher Console, DevTools and GAM. The product does not modify ad selection or replace Google's tools.</p><a class="button" href="https://tally.so/r/RWxeqJ" target="_blank" rel="noopener noreferrer">Apply for the free 14-day pilot →</a></section><section class="sources"><h2>Technical references</h2><ul><li><a href="https://developers.google.com/publisher-tag/guides/publisher-console">Google: Publisher Console developer guide</a></li><li><a href="https://support.google.com/admanager/answer/2462712">Google: troubleshoot with Publisher Console</a></li><li><a href="https://support.google.com/admanager/answer/7449957">Google: inspect webpage ad delivery</a></li></ul><h2>Related resources</h2><ul><li><a href="https://adservatory.github.io/adservatory/website/guides/google-ad-manager-ads-not-showing/">Google Ad Manager Ads Not Showing? Troubleshooting Guide</a></li><li><a href="https://adservatory.github.io/adservatory/website/guides/gpt-empty-response/">GPT Empty Ad Response: Causes and Troubleshooting</a></li><li><a href="https://adservatory.github.io/adservatory/website/google-ad-manager-monitoring-tool/">Google Ad Manager Monitoring Tool for Publishers</a></li><li><a href="https://adservatory.github.io/adservatory/website/guides/gam-slot-not-requesting/">GAM ad slot not requesting?</a></li><li><a href="https://adservatory.github.io/adservatory/website/guides/google-publisher-tag-monitoring/">Google Publisher Tag monitoring</a></li></ul></section></article></div></main>
 <footer class="foot"><div class="wrap"><span>© 2026 AdServatory · Independent AdTech monitoring project</span><a href="https://adservatory.github.io/adservatory/website/">Back to AdServatory →</a></div></footer>
+<!-- AdServatory website interaction analytics -->
+<script>
+(function () {
+  'use strict';
+  var basePath = '/adservatory/website/';
+  var pagePath = window.location.pathname;
+  var pageType = pagePath.indexOf('/guides/') !== -1 ? 'guide' :
+    pagePath.indexOf('/google-ad-manager-monitoring-tool') !== -1 ? 'product_seo' : 'homepage';
+  function track(name, params) {
+    if (typeof window.gtag !== 'function') return;
+    window.gtag('event', name, Object.assign({
+      send_to: 'G-YBM0RL0Z5Q',
+      page_type: pageType
+    }, params || {}));
+  }
+  document.addEventListener('click', function (event) {
+    if (!(event.target instanceof Element)) return;
+    var target = event.target;
+    var tab = target.closest('button[data-tab]');
+    if (tab) {
+      track('product_preview_click', {preview_type: tab.dataset.tab, preview_action: 'select_tab'});
+      return;
+    }
+    var preview = target.closest('#zoom, #realityReveal');
+    if (preview) {
+      var selected = document.querySelector('button[data-tab][aria-selected="true"]');
+      track('product_preview_click', {
+        preview_type: preview.id === 'realityReveal' ? 'reality' : (selected ? selected.dataset.tab : 'unknown'),
+        preview_action: preview.id === 'realityReveal' ? 'open_reality' : 'expand'
+      });
+      return;
+    }
+    var link = target.closest('a[href]');
+    if (!link) return;
+    var href = link.getAttribute('href') || '';
+    if (href.toLowerCase().indexOf('mailto:') === 0) {
+      track('contact_email_click', {cta_location: link.closest('footer') ? 'footer' : 'contact'});
+      return;
+    }
+    var url;
+    try { url = new URL(href, window.location.href); } catch (_) { return; }
+    if (url.hostname === 'tally.so' && /^\/r\/RWxeqJ\/?$/.test(url.pathname)) {
+      var section = link.closest('section[id]');
+      track('pilot_cta_click', {
+        cta_location: link.closest('header') ? 'header' : section ? section.id : pageType === 'homepage' ? 'other' : 'article',
+        link_url: 'https://tally.so/r/RWxeqJ'
+      });
+      return;
+    }
+    if (url.origin !== window.location.origin) return;
+    if (url.pathname.indexOf(basePath + 'guides/') === 0 ||
+        url.pathname.replace(/\/$/, '') === basePath + 'google-ad-manager-monitoring-tool') {
+      if (url.pathname.replace(/\/$/, '') !== pagePath.replace(/\/$/, '')) {
+        track('seo_guide_click', {guide_path: url.pathname, content_type: url.pathname.indexOf('/guides/') !== -1 ? 'guide' : 'product_seo'});
+      }
+      return;
+    }
+    if (url.hash === '#product') {
+      track('product_section_click', {cta_location: link.closest('header') ? 'header' : link.closest('section.hero') ? 'hero' : 'article'});
+    } else if (url.hash === '#pilot' || url.hash === '#contact') {
+      track('pilot_info_click', {cta_location: link.closest('header') ? 'header' : link.closest('section.hero') ? 'hero' : 'article'});
+    } else if (url.hash === '#detections' || url.hash === '#faq') {
+      track('section_nav_click', {section_name: url.hash.slice(1)});
+    }
+  }, true);
+  document.addEventListener('toggle', function (event) {
+    var details = event.target;
+    if (!(details instanceof HTMLDetailsElement) || !details.open || !details.closest('#faq')) return;
+    var items = Array.prototype.slice.call(document.querySelectorAll('#faq details'));
+    track('faq_open', {faq_number: items.indexOf(details) + 1});
+  }, true);
+})();
+</script>
 </body></html>
