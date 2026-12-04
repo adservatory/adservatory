@@ -811,6 +811,12 @@ footer{background:#060c1b;border-top:1px solid #1f3051;padding:25px 0;color:#91a
 @media(max-width:700px){.adservatory-site-footer{padding:27px 0 17px}.adservatory-site-footer .site-footer-inner{width:calc(100% - 34px)}.adservatory-site-footer .site-footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.adservatory-site-footer .site-footer-grid>div:first-child{grid-column:1/-1}.adservatory-breadcrumb{padding-top:12px}.adservatory-breadcrumb+.hero{padding-top:15px}}
 
 </style>
+<style id="mobile-lcp-test">
+/* Mobile LCP experiment 1: reduce hero shadow rasterization cost. */
+@media(max-width:680px){
+  .hero .emblem img{filter:drop-shadow(0 0 20px #1b6dff88)!important}
+}
+</style>
 </head><body>
 <header class="adservatory-site-header"><div class="site-header-inner"><a class="site-brand" href="#top" aria-label="AdServatory home"><img src="/adservatory/assets/brand/AdServatory_horizontal_dark.svg" alt="AdServatory" width="1055" height="310"></a><nav class="site-nav" aria-label="Main"><a href="#product">Product</a><a href="#detections">Detections</a><a href="https://adservatory.github.io/adservatory/website/guides/">Guides</a><a href="#faq">FAQ</a></nav><a class="site-audit" href="https://adservatory.github.io/adservatory/website/free-ad-delivery-audit/">Free Audit</a><a class="site-pilot" href="https://tally.so/r/RWxeqJ" target="_blank" rel="noopener noreferrer">Join the pilot →</a></div></header>
 <main id="top"><section class="hero"><div class="container hero-grid"><div><div class="eyebrow">REAL PAGE LOADS · REAL SIGNALS</div><h1>Silent ad delivery failures <span class="gradient">shouldn’t be invisible.</span></h1><p>Browser-side Google Ad Manager monitoring for publishers. AdServatory checks Google Publisher Tag (GPT) requests, slot configuration and rendering on real page loads — helping Ad Ops and development teams investigate silent delivery issues.</p><div class="hero-buttons"><a class="btn primary" href="#product">Explore the product →</a> <a class="btn outline" href="#pilot">How the pilot works</a></div><div class="facts"><span>Page-load signals</span><span>Technical context</span><span>No ad delivery changes</span></div></div><div class="emblem"><div class="hero-ripples" aria-hidden="true"></div><div class="ring"></div><div class="ring two"></div><img src="../assets/brand/AdServatory_primary.svg" alt="AdServatory shield" width="1024" height="1200" fetchpriority="high" loading="eager"><span class="hero-vertical">DETECT.<br>UNDERSTAND.<br>ACT.</span></div></div></section>
