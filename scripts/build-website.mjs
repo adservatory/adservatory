@@ -75,6 +75,7 @@ for (const file of brandFiles) {
   await mkdir(dirname(dest), { recursive: true });
   await copyFile(resolve(root, 'assets/brand', file), dest);
 }
-// Temporary deployment safeguard. Remove before the production SEO launch.
-await writeFile(resolve(out, '_headers'), '/*\n  X-Robots-Tag: noindex\n');
+// Allow indexing of public pages; keep the illustrative sample PDF out of search.
+await writeFile(resolve(out, '_headers'), '/free-ad-delivery-audit/sample/AdServatory-Sample-Audit.pdf\n  X-Robots-Tag: noindex\n');
+await writeFile(resolve(out, 'robots.txt'), 'User-agent: *\nAllow: /\nSitemap: https://adservatory.com/sitemap.xml\n');
 console.log('Website-only output ready:', out);
