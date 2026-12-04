@@ -77,11 +77,11 @@ button:focus-visible,a:focus-visible{outline:2px solid #6be4ff;outline-offset:4p
 .stat small{display:block;color:#929ab6;font-size:9px;letter-spacing:.5px}
 .stat strong{display:block;font-size:22px;color:#ff9b33}
 .stat:nth-child(2) strong{color:white}
-.stat:nth-child(3) strong{color:#fa555a}
+.stat:nth-child(3) strong{color:#ff858a}
 .incidentbox,.incident-row{background:#2a2b3f;border:1px solid #393b53;border-radius:8px;padding:14px;margin:10px 0}
 .incidentbox b{font-size:12px}
 .incidentbox p{margin:6px 0!important;font-size:11px!important}
-.red{color:#fa5358}
+.red{color:#ff858a}
 .blue{color:#799cff}
 .bars{display:flex;align-items:end;gap:10px;height:95px;margin-top:18px;padding-top:8px;border-bottom:1px solid #515473}
 .bars span{flex:1;background:linear-gradient(#746dff,#3d4ade);min-height:10px;border-radius:4px 4px 0 0}
@@ -789,7 +789,28 @@ footer{background:#060c1b;border-top:1px solid #1f3051;padding:25px 0;color:#91a
 
 .emblem img{height:auto}
 </style>
-<link rel="stylesheet" href="/adservatory/website/site-footer.css">
+<style id="critical-site-footer">/* Inlined from website/site-footer.css; keep in sync with shared stylesheet. */
+/* Shared public footer and guide breadcrumbs */
+.adservatory-site-footer{background:#080f26;border-top:1px solid #263659;color:#aab9d6;padding:38px 0 20px;font-size:13px;line-height:1.65}
+.adservatory-site-footer .site-footer-inner{width:min(1170px,calc(100% - 48px));margin:auto}
+.adservatory-site-footer .site-footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:28px;align-items:start}
+.adservatory-site-footer .site-footer-logo{display:block;width:190px;max-width:100%;height:auto}
+.adservatory-site-footer p{margin:10px 0 0;max-width:300px}
+.adservatory-site-footer h2{font-size:13px;color:#edf3ff;font-weight:750;margin:5px 0 10px}
+.adservatory-site-footer a{color:#b9c8e3;text-decoration:none;overflow-wrap:anywhere}
+.adservatory-site-footer a:hover,.adservatory-site-footer a:focus-visible{color:#75d9ff}
+.adservatory-site-footer nav a{display:block;margin:6px 0}
+.adservatory-site-footer .site-footer-bottom{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;border-top:1px solid #263659;margin-top:26px;padding-top:15px;color:#90a6ca;font-size:12px}
+.adservatory-breadcrumb{padding:18px 0 0;font-size:12px;line-height:1.6;color:#91a8cd}
+.adservatory-breadcrumb ol{display:flex;flex-wrap:wrap;gap:5px 8px;align-items:center;list-style:none;margin:0;padding:0}
+.adservatory-breadcrumb li+li:before{content:"/";color:#6983ae;margin-right:8px}
+.adservatory-breadcrumb a{color:#91bfff;text-decoration:none}
+.adservatory-breadcrumb a:hover{text-decoration:underline}
+.adservatory-breadcrumb [aria-current=page]{color:#c0cce2}
+.adservatory-breadcrumb+.hero{padding-top:20px}
+@media(max-width:700px){.adservatory-site-footer{padding:27px 0 17px}.adservatory-site-footer .site-footer-inner{width:calc(100% - 34px)}.adservatory-site-footer .site-footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.adservatory-site-footer .site-footer-grid>div:first-child{grid-column:1/-1}.adservatory-breadcrumb{padding-top:12px}.adservatory-breadcrumb+.hero{padding-top:15px}}
+
+</style>
 </head><body>
 <header class="adservatory-site-header"><div class="site-header-inner"><a class="site-brand" href="#top" aria-label="AdServatory home"><img src="/adservatory/assets/brand/AdServatory_horizontal_dark.svg" alt="AdServatory" width="1055" height="310"></a><nav class="site-nav" aria-label="Main"><a href="#product">Product</a><a href="#detections">Detections</a><a href="https://adservatory.github.io/adservatory/website/guides/">Guides</a><a href="#faq">FAQ</a></nav><a class="site-audit" href="https://adservatory.github.io/adservatory/website/free-ad-delivery-audit/">Free Audit</a><a class="site-pilot" href="https://tally.so/r/RWxeqJ" target="_blank" rel="noopener noreferrer">Join the pilot →</a></div></header>
 <main id="top"><section class="hero"><div class="container hero-grid"><div><div class="eyebrow">REAL PAGE LOADS · REAL SIGNALS</div><h1>Silent ad delivery failures <span class="gradient">shouldn’t be invisible.</span></h1><p>Browser-side Google Ad Manager monitoring for publishers. AdServatory checks Google Publisher Tag (GPT) requests, slot configuration and rendering on real page loads — helping Ad Ops and development teams investigate silent delivery issues.</p><div class="hero-buttons"><a class="btn primary" href="#product">Explore the product →</a> <a class="btn outline" href="#pilot">How the pilot works</a></div><div class="facts"><span>Page-load signals</span><span>Technical context</span><span>No ad delivery changes</span></div></div><div class="emblem"><div class="hero-ripples" aria-hidden="true"></div><div class="ring"></div><div class="ring two"></div><img src="../assets/brand/AdServatory_primary.svg" alt="AdServatory shield" width="1024" height="1200" fetchpriority="high" loading="eager"><span class="hero-vertical">DETECT.<br>UNDERSTAND.<br>ACT.</span></div></div></section>
