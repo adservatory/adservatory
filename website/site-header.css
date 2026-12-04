@@ -1,0 +1,19 @@
+/* Shared public website header — matches the original homepage. */
+.adservatory-site-header{position:sticky;top:0;z-index:20;background:#080f26ed;backdrop-filter:blur(15px);border-bottom:1px solid #24365a;box-shadow:0 2px 35px #1455ff19}
+.adservatory-site-header:after{content:"";display:block;height:2px;background:linear-gradient(90deg,transparent,#1d99ff 22%,#9258ff 52%,#19b8f4 78%,transparent);opacity:.74;box-shadow:0 0 18px #307dff8c}
+.adservatory-site-header .site-header-inner{width:min(1170px,calc(100% - 48px));margin:auto;min-height:77px;display:flex;align-items:center;gap:16px;box-sizing:border-box}
+.adservatory-site-header a{text-decoration:none;box-sizing:border-box}
+.adservatory-site-header .site-brand{display:flex;align-items:center;margin-right:auto;flex-shrink:0}
+.adservatory-site-header .site-brand img{width:190px;height:auto;max-height:56px;object-fit:contain;display:block}
+.adservatory-site-header .site-nav{display:flex;align-items:center;gap:23px}
+.adservatory-site-header .site-nav a{font-size:13px;line-height:1.55;color:#ccd6ec;white-space:nowrap}
+.adservatory-site-header .site-nav a:hover,.adservatory-site-header .site-nav a[aria-current=page]{color:#75d9ff}
+.adservatory-site-header .site-audit,.adservatory-site-header .site-pilot{display:inline-flex;align-items:center;justify-content:center;border-radius:9px;min-height:39px;font-size:13px;font-weight:750;line-height:1.55;white-space:nowrap;transition:transform .18s}
+.adservatory-site-header .site-audit{border:1px solid #359ce9;padding:8px 14px;color:#75d9ff}
+.adservatory-site-header .site-audit:hover,.adservatory-site-header .site-audit[aria-current=page]{background:#15335a;color:#b5edff}
+.adservatory-site-header .site-pilot{background:linear-gradient(100deg,#009fff,#165bf5 72%,#683cf4);border:1px solid #338fff;box-shadow:0 0 26px #126cf66b;padding:8px 17px;color:#fff}
+.adservatory-site-header .site-pilot:hover{transform:translateY(-2px);color:#fff}
+.adservatory-site-header a:focus-visible{outline:2px solid #74e0ff;outline-offset:4px}
+@media(max-width:900px){.adservatory-site-header .site-header-inner{width:min(1170px,calc(100% - 34px));min-height:65px;flex-wrap:wrap;gap:6px 12px;padding-top:6px}.adservatory-site-header .site-brand img{width:145px;max-height:43px}.adservatory-site-header .site-nav{order:3;flex-basis:100%;justify-content:center;gap:clamp(12px,4vw,26px);padding:0 0 10px}.adservatory-site-header .site-nav a,.adservatory-site-header .site-audit{font-size:12px}.adservatory-site-header .site-audit{min-height:34px;padding:6px 11px}.adservatory-site-header .site-pilot{display:none}html{scroll-padding-top:120px}}
+@media(max-width:350px){.adservatory-site-header .site-brand img{width:128px}.adservatory-site-header .site-nav{gap:12px}}
+@media(prefers-reduced-motion:reduce){.adservatory-site-header .site-pilot{transition:none}}
