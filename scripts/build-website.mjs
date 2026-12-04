@@ -24,6 +24,8 @@ const websiteFiles = [
   "terms/index.html",
   "site-header.css",
   "site-footer.css",
+  "site-consent.css",
+  "site-consent.js",
   "overview.webp",
   "incidents.webp",
   "reality.webp",
