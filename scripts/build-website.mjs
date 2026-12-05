@@ -1,4 +1,4 @@
-// Cloudflare website-only build. The GitHub Pages source stays unchanged.
+// Cloudflare website-only build. Strip the legacy GitHub redirect before deployment.
 import { readFile, writeFile, mkdir, rm, copyFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -30,7 +30,8 @@ const websiteFiles = [
   "incidents.webp",
   "reality.webp",
   "og-image.jpg",
-  "sitemap.xml"
+  "sitemap.xml",
+  "favicon.png"
 ];
 const brandFiles = [
   "AdServatory_compact.svg",
@@ -53,6 +54,8 @@ for (const file of websiteFiles) {
   await mkdir(dirname(dest), { recursive: true });
   if (/\.(html|css|xml)$/.test(file)) {
     let content = await readFile(source, 'utf8');
+    // GitHub Pages alone serves the legacy redirect; never publish it on the canonical host.
+    content = content.replace(/<!-- github-legacy-redirect:start -->[\s\S]*?<!-- github-legacy-redirect:end -->\n?/g, '');
     // Keep canonical, social metadata and structured data absolute.
     content = content.replaceAll(oldBase, newBase);
     // Navigation must remain on the current host, including workers.dev tests.

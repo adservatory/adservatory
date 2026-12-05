@@ -1,7 +1,12 @@
 <!doctype html>
 <html lang="en">
 <head>
+<!-- github-legacy-redirect:start -->
+<meta http-equiv="refresh" content="0;url=https://adservatory.com/guides/google-publisher-tag-monitoring/">
+<script>if(location.hostname==='adservatory.github.io'){location.replace("https://adservatory.com/guides/google-publisher-tag-monitoring/"+location.search+location.hash);}</script>
+<!-- github-legacy-redirect:end -->
 <link rel="icon" type="image/svg+xml" href="../../../assets/brand/AdServatory_favicon.svg">
+<link rel="icon" type="image/png" sizes="96x96" href="https://adservatory.com/favicon.png">
 <!-- Google tag (GA4) -->
 
 
@@ -11,9 +16,9 @@
 <meta name="description" content="Learn which GPT delivery signals matter: initialization, slot requests, empty responses, size mismatches, missing DOM containers and rendering issues.">
 <link rel="canonical" href="https://adservatory.com/guides/google-publisher-tag-monitoring/">
 <meta property="og:type" content="article"><meta property="og:title" content="Google Publisher Tag Monitoring: GPT Delivery Signals | AdServatory">
-<meta property="og:description" content="Learn which GPT delivery signals matter: initialization, slot requests, empty responses, size mismatches, missing DOM containers and rendering issues."><meta property="og:url" content="https://adservatory.github.io/adservatory/website/guides/google-publisher-tag-monitoring/">
-<meta property="og:image" content="https://adservatory.github.io/adservatory/website/og-image.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="AdServatory brand banner with an illustrative ad delivery monitoring dashboard.">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://adservatory.github.io/adservatory/website/og-image.jpg">
+<meta property="og:description" content="Learn which GPT delivery signals matter: initialization, slot requests, empty responses, size mismatches, missing DOM containers and rendering issues."><meta property="og:url" content="https://adservatory.com/guides/google-publisher-tag-monitoring/">
+<meta property="og:image" content="https://adservatory.com/og-image.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="AdServatory brand banner with an illustrative ad delivery monitoring dashboard.">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://adservatory.com/og-image.jpg">
 <style>:root{color-scheme:dark;--bg:#070e22;--card:#101a35;--border:#263659;--text:#f6f8ff;--muted:#b8c7e2;--blue:#45beff}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#143b8147,transparent 38%),var(--bg);color:var(--text);font:16px/1.75 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:#6ed4ff}a:hover{color:#b4eaff}a:focus-visible{outline:2px solid #74e0ff;outline-offset:3px}.wrap{width:min(940px,calc(100% - 40px));margin:auto}.top{border-bottom:1px solid var(--border);background:#080f26ee}.top .wrap{display:flex;gap:20px;align-items:center;justify-content:space-between;padding:18px 0}.brand{display:flex;align-items:center;gap:11px;color:var(--text);font-weight:800;text-decoration:none;letter-spacing:-.3px}.brand img{width:165px;height:auto;max-height:49px;object-fit:contain;display:block}.nav a{font-size:14px;text-decoration:none;color:#d2e4fa;margin-left:22px}.hero{padding:38px 0 16px}.kicker{color:#8eb7ff;font-size:12px;letter-spacing:2px;font-weight:800;text-transform:uppercase}.hero h1{font-size:clamp(32px,5vw,56px);line-height:1.15;letter-spacing:-1.8px;margin:12px 0 10px}.deck{font-size:19px;max-width:810px;color:#c2d0e8;margin:0 0 10px}.meta{color:#9fb3d8;font-size:13px;margin:12px 0 0}.content{padding-bottom:60px}.content section{margin:26px 0;padding:0 2px}.content section:first-child{margin-top:10px}.content .panel{padding:26px 28px;background:linear-gradient(145deg,#152348,#0b1733);border:1px solid #34528a;border-radius:14px}.content h2{font-size:clamp(23px,3vw,30px);line-height:1.3;letter-spacing:-.5px;margin:0 0 8px}.content p,.content li{color:#c7d2e9}.content p{margin:8px 0 12px}.content li{margin:7px 0}.content ul{padding-left:23px}code{font:0.92em/1.6 ui-monospace,Consolas,monospace;color:#bce4ff;background:#192d52;padding:2px 5px;border-radius:4px}pre{white-space:pre;overflow:auto;padding:18px;border-radius:10px;border:1px solid #35537d;background:#040b1a}pre code{background:transparent;padding:0;font-size:13px}.matrix{display:grid;gap:12px;grid-template-columns:repeat(3,1fr);margin-top:12px}.matrix div{padding:17px;border:1px solid var(--border);border-radius:11px;background:#122241}.matrix strong,.matrix span{display:block}.matrix span{color:#c3d2eb;font-size:14px;margin-top:9px}.button{display:inline-flex;margin-top:12px;padding:12px 20px;border-radius:9px;background:linear-gradient(100deg,#22639e,#3558a3 72%,#50478e);font-size:14px;font-weight:800;color:#fff;text-decoration:none}.button:hover{color:#fff}.sources{border-top:1px solid var(--border);padding-top:30px!important}.sources a{overflow-wrap:anywhere}.foot{border-top:1px solid var(--border);padding:20px 0 34px;color:#a8bbd9;font-size:13px}.foot .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}@media(max-width:620px){.hero{padding:28px 0 12px}.nav a{margin-left:11px;font-size:12px}.brand{font-size:14px}.matrix{grid-template-columns:1fr}.content .panel{padding:20px}.deck{font-size:17px}}</style>
 <link rel="stylesheet" href="/adservatory/website/site-header.css">
 <link rel="stylesheet" href="/adservatory/website/site-footer.css">
@@ -28,19 +33,19 @@
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://adservatory.github.io/adservatory/website/"
+          "item": "https://adservatory.com/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Guides",
-          "item": "https://adservatory.github.io/adservatory/website/guides/"
+          "item": "https://adservatory.com/guides/"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "Google Publisher Tag Monitoring: GPT Delivery Signals",
-          "item": "https://adservatory.github.io/adservatory/website/guides/google-publisher-tag-monitoring/"
+          "item": "https://adservatory.com/guides/google-publisher-tag-monitoring/"
         }
       ]
     },
@@ -50,17 +55,17 @@
       "description": "Learn which GPT delivery signals matter: initialization, slot requests, empty responses, size mismatches, missing DOM containers and rendering issues.",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://adservatory.github.io/adservatory/website/guides/google-publisher-tag-monitoring/"
+        "@id": "https://adservatory.com/guides/google-publisher-tag-monitoring/"
       },
       "author": {
         "@type": "Organization",
         "name": "AdServatory",
-        "url": "https://adservatory.github.io/adservatory/website/about/"
+        "url": "https://adservatory.com/about/"
       },
       "publisher": {
         "@type": "Organization",
         "name": "AdServatory",
-        "url": "https://adservatory.github.io/adservatory/website/"
+        "url": "https://adservatory.com/"
       },
       "inLanguage": "en"
     }
@@ -71,8 +76,8 @@
 <script defer src="/adservatory/website/site-consent.js"></script>
 </head>
 <body>
-<header class="adservatory-site-header"><div class="site-header-inner"><a class="site-brand" href="https://adservatory.github.io/adservatory/website/" aria-label="AdServatory home"><img src="/adservatory/assets/brand/AdServatory_horizontal_dark.svg" alt="AdServatory"></a><nav class="site-nav" aria-label="Main"><a href="https://adservatory.github.io/adservatory/website/#product">Product</a><a href="https://adservatory.github.io/adservatory/website/#detections">Detections</a><a href="https://adservatory.github.io/adservatory/website/guides/">Guides</a><a href="https://adservatory.github.io/adservatory/website/#faq">FAQ</a></nav><a class="site-audit" href="https://adservatory.github.io/adservatory/website/free-ad-delivery-audit/">Free Audit</a><a class="site-pilot" href="https://tally.so/r/RWxeqJ" target="_blank" rel="noopener noreferrer">Join the pilot →</a></div></header>
-<main><div class="wrap"><nav class="adservatory-breadcrumb" aria-label="Breadcrumb"><ol><li><a href="https://adservatory.github.io/adservatory/website/">Home</a></li><li><a href="https://adservatory.github.io/adservatory/website/guides/">Guides</a></li><li><span aria-current="page">Google Publisher Tag Monitoring: GPT Delivery Signals</span></li></ol></nav><section class="hero"><div class="kicker">Ad Delivery Troubleshooting / AdServatory Guides</div><h1>Google Publisher Tag monitoring: the delivery signals worth watching</h1><p class="deck">GAM reporting tells you what was recorded; browser-side GPT monitoring adds context about what happened during a particular page load. Here is a practical way to separate normal behavior from actionable signals.</p><p class="meta">AdServatory technical guide · November 2026</p></section><article class="content"><section class="panel"><h2>Quick answer</h2><div class="matrix"><div><strong>Setup</strong><span>Check GPT initialization, expected network and slot registration.</span></div><div><strong>Request and response</strong><span>Observe slotRequested and slotRenderEnded; account for consent and lazy loading.</span></div><div><strong>Render</strong><span>Inspect empty results, size mismatch, collapsed containers and overlap.</span></div></div></section><section class="panel"><h2>Think in three layers: setup, request and render</h2>
+<header class="adservatory-site-header"><div class="site-header-inner"><a class="site-brand" href="https://adservatory.com/" aria-label="AdServatory home"><img src="/adservatory/assets/brand/AdServatory_horizontal_dark.svg" alt="AdServatory"></a><nav class="site-nav" aria-label="Main"><a href="https://adservatory.com/#product">Product</a><a href="https://adservatory.com/#detections">Detections</a><a href="https://adservatory.com/guides/">Guides</a><a href="https://adservatory.com/#faq">FAQ</a></nav><a class="site-audit" href="https://adservatory.com/free-ad-delivery-audit/">Free Audit</a><a class="site-pilot" href="https://tally.so/r/RWxeqJ" target="_blank" rel="noopener noreferrer">Join the pilot →</a></div></header>
+<main><div class="wrap"><nav class="adservatory-breadcrumb" aria-label="Breadcrumb"><ol><li><a href="https://adservatory.com/">Home</a></li><li><a href="https://adservatory.com/guides/">Guides</a></li><li><span aria-current="page">Google Publisher Tag Monitoring: GPT Delivery Signals</span></li></ol></nav><section class="hero"><div class="kicker">Ad Delivery Troubleshooting / AdServatory Guides</div><h1>Google Publisher Tag monitoring: the delivery signals worth watching</h1><p class="deck">GAM reporting tells you what was recorded; browser-side GPT monitoring adds context about what happened during a particular page load. Here is a practical way to separate normal behavior from actionable signals.</p><p class="meta">AdServatory technical guide · November 2026</p></section><article class="content"><section class="panel"><h2>Quick answer</h2><div class="matrix"><div><strong>Setup</strong><span>Check GPT initialization, expected network and slot registration.</span></div><div><strong>Request and response</strong><span>Observe slotRequested and slotRenderEnded; account for consent and lazy loading.</span></div><div><strong>Render</strong><span>Inspect empty results, size mismatch, collapsed containers and overlap.</span></div></div></section><section class="panel"><h2>Think in three layers: setup, request and render</h2>
 <p>Publisher ad delivery is not one event. The GPT library must initialize, eligible slots must request ads, and returned creative content must render in the intended page layout. Monitoring each stage produces more useful troubleshooting evidence than a single “ad missing” alert.</p></section>
 <section><h2>Layer 1 — GPT initialization and configuration</h2>
 <ul><li><strong>GPT script missing or inactive:</strong> Is the library present and initialized when the page expects GAM ads?</li>
@@ -98,12 +103,12 @@
 <section class="panel"><h2>See how AdServatory approaches this</h2>
 <p>AdServatory observes GPT and DOM signals on real page loads, surfaces delivery and configuration incidents, and provides technical context for investigation. Publishers can evaluate its accuracy and usefulness in a free 14-day monitoring pilot on an agreed site.</p>
 <a class="button" href="https://tally.so/r/RWxeqJ" target="_blank" rel="noopener noreferrer">Apply for the free 14-day pilot →</a></section>
-<section class="panel"><h2>Need a second opinion on your ad delivery?</h2><p>Get an independent technical assessment of up to three selected pages on your publisher website. No installation or account access required.</p><a class="audit-secondary" href="https://adservatory.github.io/adservatory/website/free-ad-delivery-audit/">Explore your free audit →</a><p><a href="https://adservatory.github.io/adservatory/website/guides/">View all guides →</a></p></section><section class="sources"><h2>Technical references</h2>
+<section class="panel"><h2>Need a second opinion on your ad delivery?</h2><p>Get an independent technical assessment of up to three selected pages on your publisher website. No installation or account access required.</p><a class="audit-secondary" href="https://adservatory.com/free-ad-delivery-audit/">Explore your free audit →</a><p><a href="https://adservatory.com/guides/">View all guides →</a></p></section><section class="sources"><h2>Technical references</h2>
 <ul><li><a href="https://developers.google.com/publisher-tag/reference">Google Publisher Tag event reference</a></li>
 <li><a href="https://developers.google.com/publisher-tag/guides/control-ad-loading">Google: loading and refresh controls</a></li>
 <li><a href="https://developers.google.com/publisher-tag/samples/ad-event-listeners">Google: event listener sample</a></li></ul>
 <p>Related guide: <a href="../gam-slot-not-requesting/">GAM ad slot not requesting: troubleshooting</a>.</p></section></article></div></main>
-<footer class="adservatory-site-footer"><div class="site-footer-inner"><div class="site-footer-grid"><div><a href="https://adservatory.github.io/adservatory/website/"><img class="site-footer-logo" src="/adservatory/assets/brand/AdServatory_horizontal_dark.svg" alt="AdServatory"></a><p>Ad delivery monitoring built from hands-on Ad Ops experience.</p></div><nav aria-label="Product footer"><h2>Product</h2><a href="https://adservatory.github.io/adservatory/website/#product">Product preview</a><a href="https://adservatory.github.io/adservatory/website/#detections">Detections</a><a href="https://adservatory.github.io/adservatory/website/#pilot">14-day pilot</a></nav><nav aria-label="Resources footer"><h2>Resources</h2><a href="https://adservatory.github.io/adservatory/website/guides/">Guides</a><a href="https://adservatory.github.io/adservatory/website/free-ad-delivery-audit/">Free Audit</a><a href="https://adservatory.github.io/adservatory/website/about/">About AdServatory</a></nav><nav aria-label="Legal and contact"><h2>Company &amp; contact</h2><a href="https://adservatory.github.io/adservatory/website/privacy/">Privacy Policy</a><a href="https://adservatory.github.io/adservatory/website/terms/">Terms of Use</a><a href="mailto:adservatory@gmail.com">Contact us</a></nav></div><div class="site-footer-bottom"><span>© 2026 AdServatory · Independent AdTech monitoring project</span><span>Never Miss a Beat.</span></div><div style="font-size:11px;color:#9db1d0;padding-top:10px">AdServatory is independent and is not affiliated with or endorsed by Google.</div></div></footer>
+<footer class="adservatory-site-footer"><div class="site-footer-inner"><div class="site-footer-grid"><div><a href="https://adservatory.com/"><img class="site-footer-logo" src="/adservatory/assets/brand/AdServatory_horizontal_dark.svg" alt="AdServatory"></a><p>Ad delivery monitoring built from hands-on Ad Ops experience.</p></div><nav aria-label="Product footer"><h2>Product</h2><a href="https://adservatory.com/#product">Product preview</a><a href="https://adservatory.com/#detections">Detections</a><a href="https://adservatory.com/#pilot">14-day pilot</a></nav><nav aria-label="Resources footer"><h2>Resources</h2><a href="https://adservatory.com/guides/">Guides</a><a href="https://adservatory.com/free-ad-delivery-audit/">Free Audit</a><a href="https://adservatory.com/about/">About AdServatory</a></nav><nav aria-label="Legal and contact"><h2>Company &amp; contact</h2><a href="https://adservatory.com/privacy/">Privacy Policy</a><a href="https://adservatory.com/terms/">Terms of Use</a><a href="mailto:adservatory@gmail.com">Contact us</a></nav></div><div class="site-footer-bottom"><span>© 2026 AdServatory · Independent AdTech monitoring project</span><span>Never Miss a Beat.</span></div><div style="font-size:11px;color:#9db1d0;padding-top:10px">AdServatory is independent and is not affiliated with or endorsed by Google.</div></div></footer>
 <!-- AdServatory website interaction analytics -->
 <script>
 (function () {
